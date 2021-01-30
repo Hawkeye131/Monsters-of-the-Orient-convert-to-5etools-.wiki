@@ -1,11 +1,11 @@
 # Creature Tracker 
 
 ## Name page number - Status - Token/Art?
-* Adult Dokufu 16 
+* Adult Dokufu 16 - DONE - NONE 
 * Aka Manto 10
 * Akuma 78
 * Akuma Spawn (Amaranthian) 71
-* Ancient Dokufu 17
+* Ancient Dokufu 17 
 * Arcane Golem 33
 * Arugai no Oni (Vicious Slicer) 72
 * Ashi no Oni (Barbed Lurker) 72
